@@ -1,0 +1,14 @@
+# VS Code settings
+.vscode/
+
+# Build files
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+
+# Logs
+*.log
